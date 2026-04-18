@@ -10,7 +10,7 @@ My general plan and goals for the year:
 
 | Resource                   | What I learned                 | Price | Link | Notes |
 | -------------------------- | ------------------------------ | ----- | ---- | ----- |
-| Colt Steele's MySQL Course | MySQL and relational databases | Paid  | [Link](https://www.udemy.com/course/the-ultimate-mysql-bootcamp-go-from-sql-beginner-to-expert/) | Link  |
+| Colt Steele's MySQL Course | MySQL and relational databases | Paid  | [Link](https://www.udemy.com/course/the-ultimate-mysql-bootcamp-go-from-sql-beginner-to-expert/) | [Link](https://github.com/syedumaircodes/colt-steele-mysql)  |
 
 ## Projects Built
 
